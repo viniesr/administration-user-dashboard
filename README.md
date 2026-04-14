@@ -1,12 +1,12 @@
 <h1 align="center">VLF System - Admin Dashboard UI/UX</h1>
 
 <p align="center">
-  Um Design System completo e protÛtipo de alta fidelidade para gest„o corporativa de usu·rios, controle de permissıes e logs de auditoria.
+  Um Design System completo e prot√≥tipo de alta fidelidade para gest√£o corporativa de usu√°rios, controle de permiss√µes e logs de auditoria.
 </p>
 
 <p align="center">
   <a href="https://www.figma.com/proto/ghVXBoVmoq6QhVyOtfVRKY/Prot%C3%B3tipo-desktop?page-id=0%3A1&node-id=183-468&p=f&viewport=-182%2C145%2C0.32&t=HQYhEfQykxhXKrfJ-1&scaling=contain&content-scaling=fixed&starting-point-node-id=183%3A468&show-proto-sidebar=1" target="_blank">
-    <img src="https://img.shields.io/badge/Figma-Visualizar_ProtÛtipo-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Visualizar no Figma" />
+    <img src="https://img.shields.io/badge/Figma-Visualizar_Prot√≥tipo-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Visualizar no Figma" />
   </a>
 </p>
 
@@ -16,66 +16,62 @@
   <img src="assets/CAPA.png" alt="Preview do VLF System" width="100%">
 </p>
 
-## ?? Sobre o Projeto
+## üìå Sobre o Projeto
 
-O **VLF System** nasceu da necessidade de modernizar e centralizar a vis„o administrativa (Admin View) de sistemas de gest„o. O foco deste projeto foi criar uma interface limpa, escal·vel e com forte feedback visual, permitindo que administradores gerenciem bases de usu·rios densas sem atrito cognitivo.
+O **VLF System** nasceu da necessidade de modernizar e centralizar a vis√£o administrativa (Admin View) de sistemas de gest√£o. O foco deste projeto foi criar uma interface limpa, escal√°vel e com forte feedback visual, permitindo que administradores gerenciem bases de usu√°rios densas sem atrito cognitivo.
 
-Este projeto n„o È apenas um layout est·tico; ele foi construÌdo com uma mentalidade de **Engenharia Front-end**, utilizando lÛgicas de estado, vari·veis booleanas e componentizaÁ„o modular dentro do Figma para simular uma aplicaÁ„o real.
+Este projeto n√£o √© apenas um layout est√°tico; ele foi constru√≠do com uma mentalidade de **Engenharia Front-end**, utilizando l√≥gicas de estado, vari√°veis booleanas e componentiza√ß√£o modular dentro do Figma para simular uma aplica√ß√£o real.
 
-## ?? Principais Funcionalidades
+## ‚öôÔ∏è Principais Funcionalidades
 
-* **Dashboard de KPIs:** Vis„o macro de usu·rios ativos, suspensos e alertas de seguranÁa em tempo real.
-* **Gest„o de Usu·rios (CRUD):** Fluxos completos para visualizar, editar, criar e bloquear/desbloquear acessos.
-* **Controle de Permissıes Granular:** Painel dedicado para habilitar/desabilitar permissıes especÌficas (Visualizar, Criar, Excluir).
-* **Logs de Auditoria:** Tabela de rastreabilidade de aÁıes crÌticas de seguranÁa do sistema.
-* **Filtragem Din‚mica:** Sistema de filtros na tabela utilizando troca de estados e inst‚ncias visuais.
-
----
-
-## ?? Arquitetura do Design System
-
-Para garantir a consistÍncia visual e facilitar o *handoff* para o desenvolvimento, o projeto conta com uma biblioteca de componentes robusta. 
-
-<img src="assets/design_system.png" alt="Componentes e Variantes" width="100%">
-
-### LÛgicas Implementadas no ProtÛtipo:
-* **Auto Layout:** Utilizado em 100% dos cards e tabelas para garantir responsividade e espaÁamentos matematicamente precisos.
-* **Vari·veis e Estados Booleano:** ImplementaÁ„o de lÛgicas do tipo `Set variable to true/false` para controlar o estado global de botıes (ex: Toggle de Bloqueio/Desbloqueio) sem precisar duplicar telas inteiras.
-* **Interactive Components:** Menus dropdown, overlays de confirmaÁ„o de exclus„o e inputs com estados de foco integrados nativamente.
+* **Dashboard de KPIs:** Vis√£o macro de usu√°rios ativos, suspensos e alertas de seguran√ßa em tempo real.
+* **Gest√£o de Usu√°rios (CRUD):** Fluxos completos para visualizar, editar, criar e bloquear/desbloquear acessos.
+* **Controle de Permiss√µes Granular:** Painel dedicado para habilitar/desabilitar permiss√µes espec√≠ficas (Visualizar, Criar, Excluir).
+* **Logs de Auditoria:** Tabela de rastreabilidade de a√ß√µes cr√≠ticas de seguran√ßa do sistema.
+* **Filtragem Din√¢mica:** Sistema de filtros na tabela utilizando troca de estados e inst√¢ncias visuais.
 
 ---
 
-## ?? DemonstraÁ„o dos Fluxos
+## üé® Arquitetura do Design System
 
-Aqui est„o alguns dos fluxos interativos configurados no protÛtipo:
+### L√≥gicas Implementadas no Prot√≥tipo:
+* **Auto Layout:** Utilizado em 100% dos cards e tabelas para garantir responsividade e espa√ßamentos matematicamente precisos.
+* **Vari√°veis e Estados Booleano:** Implementa√ß√£o de l√≥gicas do tipo `Set variable to true/false` para controlar o estado global de bot√µes (ex: Toggle de Bloqueio/Desbloqueio) sem precisar duplicar telas inteiras.
+* **Interactive Components:** Menus dropdown, overlays de confirma√ß√£o de exclus√£o e inputs com estados de foco integrados nativamente.
 
-### 1. Filtragem Din‚mica da Tabela
-NavegaÁ„o entre diferentes estados de visualizaÁ„o de dados utilizando lÛgicas de *Smart Animate* para simular requisiÁıes de banco de dados e aplicaÁ„o de filtros em tempo real.
+---
+
+## üöÄ Demonstra√ß√£o dos Fluxos
+
+Aqui est√£o alguns dos fluxos interativos configurados no prot√≥tipo:
+
+### 1. Filtragem Din√¢mica da Tabela
+Navega√ß√£o entre diferentes estados de visualiza√ß√£o de dados utilizando l√≥gicas de *Smart Animate* para simular requisi√ß√µes de banco de dados e aplica√ß√£o de filtros em tempo real.
 
 <p align="center">
-  <img src="assets/usertable.gif" alt="AnimaÁ„o da filtragem da tabela" width="80%">
+  <img src="assets/userstable.gif" alt="Anima√ß√£o da filtragem da tabela" width="80%">
 </p>
 
-### 2. Gest„o de Perfil e Permissıes
-NavegaÁ„o fluida pelo perfil do usu·rio, demonstrando a alteraÁ„o de dados, controle de permissıes (switches on/off) e o fluxo de bloqueio/desbloqueio de acesso.
+### 2. Gest√£o de Perfil e Permiss√µes
+Navega√ß√£o fluida pelo perfil do usu√°rio, demonstrando a altera√ß√£o de dados, controle de permiss√µes (switches on/off) e o fluxo de bloqueio/desbloqueio de acesso.
 
 <p align="center">
-  <img src="assets/userview.gif" alt="AnimaÁ„o da vis„o e ediÁ„o do usu·rio" width="80%">
+  <img src="assets/userview.gif" alt="Anima√ß√£o da vis√£o e edi√ß√£o do usu√°rio" width="80%">
 </p>
 
-### 3. Cadastro de Novos Usu·rios
-Fluxo completo e interativo para a adiÁ„o de um novo membro ao sistema, validando a seleÁ„o de nÌveis de acesso e escolha de avatar.
+### 3. Cadastro de Novos Usu√°rios
+Fluxo completo e interativo para a adi√ß√£o de um novo membro ao sistema, validando a sele√ß√£o de n√≠veis de acesso e escolha de avatar.
 
 <p align="center">
-  <img src="assets/cadastro.gif" alt="AnimaÁ„o do cadastro de usu·rio" width="80%">
+  <img src="assets/cadastro.gif" alt="Anima√ß√£o do cadastro de usu√°rio" width="80%">
 </p>
 
 ---
 
-## ?? Como visualizar
+## üíª Como visualizar
 
-1. Acesse o protÛtipo interativo [clicando aqui](https://www.figma.com/proto/ghVXBoVmoq6QhVyOtfVRKY/Prot%C3%B3tipo-desktop?page-id=0%3A1&node-id=183-468&p=f&viewport=-182%2C145%2C0.32&t=HQYhEfQykxhXKrfJ-1&scaling=contain&content-scaling=fixed&starting-point-node-id=183%3A468&show-proto-sidebar=1).
-2. Para explorar o arquivo fonte, componentes e vari·veis, a permiss„o de visualizaÁ„o do editor est· habilitada no mesmo link.
+1. Acesse o prot√≥tipo interativo [clicando aqui](https://www.figma.com/proto/ghVXBoVmoq6QhVyOtfVRKY/Prot%C3%B3tipo-desktop?page-id=0%3A1&node-id=183-468&p=f&viewport=-182%2C145%2C0.32&t=HQYhEfQykxhXKrfJ-1&scaling=contain&content-scaling=fixed&starting-point-node-id=183%3A468&show-proto-sidebar=1).
+2. Para explorar o arquivo fonte, componentes e vari√°veis, a permiss√£o de visualiza√ß√£o do editor est√° habilitada no mesmo link.
 
 ---
-*Desenvolvido por VinÌcius Ramos, Fernanda Anacleto e Livya Carneiro*
+*Desenvolvido por Vin√≠cius Ramos, Fernanda Anacleto e Livya Carneiro*
